@@ -3,6 +3,13 @@ aliases:
   - "Minor Health Potion Recipe"
 tags:
   - "daggerheart/item"
+  - "form/book"
+  - "legality/common"
+  - "magic/mundane"
+  - "size/pocket"
+  - "tech/mundane"
+  - "tone/heroic"
+  - "use/crafting"
 name: "Recette de potion de soins mineure"
 effect: "Comme action de repos, vous pouvez utiliser une fiole de sang pour fabriquer une potion de soins mineure."
 roll: 19
